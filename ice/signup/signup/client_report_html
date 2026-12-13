@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Developer Report | Festus Odiley</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #222;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 25px;
+      line-height: 1.7;
+    }
+
+    h1 {
+      color: #17365d;
+      text-align: center;
+    }
+
+    h2 {
+      color: #17365d;
+      border-bottom: 2px solid #357abd;
+      padding-bottom: 8px;
+      margin-top: 35px;
+    }
+
+    a {
+      color: #1456a0;
+    }
+
+    .report {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="report">
+    <h1>Client / Developer Final Report</h1>
+    <p><strong>Name:</strong> Festus Odiley</p>
+    <p><strong>Course:</strong> WDD 130 - Web Fundamentals</p>
+
+    <h2>Client Report - Soccer Made Simple</h2>
+
+    <p>
+      For my website, I chose Soccer Made Simple because I enjoy
+      soccer and wanted to make a website that helps beginners
+      understand the game. I planned content about the rules,
+      positions, teams, and competitions. For images, I wanted
+      pictures of stadiums, players, and diagrams that would
+      help people understand soccer better.
+    </p>
+
+    <p>
+      I communicated with my lead developer, George Gengzhi,
+      through messages. He asked me questions about my site
+      plan and whether I wanted him to design the images.
+      I told him he could choose and design them. One issue
+      was that when I tried opening the published website,
+      it showed a blank white screen. I contacted him about
+      the problem so he could check it.
+    </p>
+
+    <p>
+      George worked on the project and shared the GitHub
+      repository with me. I appreciated his communication,
+      but I couldn't fully review the finished website
+      because of the blank page issue. Next time, I would
+      communicate earlier and check the website more often
+      so problems could be fixed before the deadline.
+    </p>
+
+    <p>
+      Website:
+      <a href="https://577905141.github.io/Web130-Project/">
+        Soccer Made Simple
+      </a>
+    </p>
+
+    <h2>Lead Developer Report - Compy Clips</h2>
+
+    <p>
+      As the lead developer for Compy Clips, I worked with
+      Logan, Alex, and Austin. I was responsible for the
+      homepage, while Alex worked on the Clips page and
+      Austin worked on the Compete page. I communicated
+      through our group chat and shared updates so everyone
+      knew what was happening.
+    </p>
+
+    <p>
+      Logan gave me his site plan, including the layout,
+      colors, images, and content he wanted. I used that
+      information to build the homepage. After updating
+      the website, I sent Logan the published link and
+      asked if he wanted anything changed. Communication
+      with this group went well overall.
+    </p>
+
+    <p>
+      I used GitHub Desktop to commit and push my changes
+      to the repository. I also used GitHub Pages to publish
+      the website and checked that everything looked right.
+      When Austin asked me to move the CSS into a separate
+      file, I created styles.css so the other developers
+      could use the same styling on their pages.
+    </p>
+
+    <p>
+      At first, GitHub was a little confusing because I
+      was still learning how committing, pushing, and
+      publishing worked. After practicing, I became more
+      comfortable using it and keeping the website updated.
+    </p>
+
+    <p>
+      Website:
+      <a href="https://festusodiley12.github.io/wdd130-brown/">
+        Compy Clips
+      </a>
+    </p>
+
+    <h2>Junior Developer Report</h2>
+
+    <p>
+      For my two junior developer roles, I tried contacting
+      the groups I was assigned to, but I never received
+      responses. Because of this, I didn't receive the
+      information or access I needed to start working on
+      their child pages. I wasn't completely sure what
+      each group wanted me to do because we weren't able
+      to communicate.
+    </p>
+
+    <p>
+      I also emailed my teacher about the situation to
+      explain that I couldn't get in contact with the
+      groups, but I didn't receive a response. I wanted
+      to complete my responsibilities, but without access
+      to the repositories or instructions from the team
+      leads, I wasn't able to contribute to those websites.
+    </p>
+
+    <p>
+      I didn't run into GitHub problems with those two
+      projects because I never received access to them.
+      I hope to have better communication with my teams
+      on future projects.
+    </p>
+
+    <p>
+      Junior Developer Site 1: Link not provided by team.
+    </p>
+
+    <p>
+      Junior Developer Site 2: Link not provided by team.
+    </p>
+
+    <h2>General Experience and Reflections</h2>
+
+    <p>
+      The most challenging part of this project was
+      communication. My Compy Clips team worked together,
+      but I struggled to get responses from my other
+      groups. I did my best to reach out and complete
+      the work I could. Learning GitHub was also
+      challenging at first, but I was able to figure
+      out how to publish and update a website.
+    </p>
+
+    <p>
+      What I enjoyed most was seeing the Compy Clips
+      homepage come together. It was cool seeing the
+      design, images, and colors turn into an actual
+      website that people could visit.
+    </p>
+
+    <p>
+      If I could do this project again, I would try to
+      establish communication with everyone earlier
+      and make sure I had access to all the repositories
+      from the beginning. I would also check in more
+      often to make sure everyone was making progress.
+    </p>
+
+    <p>
+      Overall, I feel more confident working on real-world
+      projects because I learned how to use HTML, CSS,
+      GitHub, and GitHub Pages. I also learned how
+      important teamwork and communication are when
+      building a website with other people.
+    </p>
+
+  </main>
+</body>
+</html>
